@@ -452,7 +452,7 @@ export default function SettingsPage() {
               <Input 
                 id="admin-password" 
                 type="password" 
-                placeholder="Minimum 6 characters"
+                placeholder="Minimum 12 characters"
 
                 value={newAdminPassword}
                 onChange={(e) => setNewAdminPassword(e.target.value)}

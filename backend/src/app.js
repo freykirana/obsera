@@ -9,6 +9,7 @@ const routes = require("./routes");
 const { notFoundHandler, errorHandler } = require("./middlewares/error.middleware");
 
 const app = express();
+app.set("trust proxy", 1); // exactly one reverse proxy in front on the host
 
 app.use(helmet());
 app.use(
